@@ -1,0 +1,33 @@
+# Saturday 5 December 2026 — The World in One Day
+
+[![news-image-20261205](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205)
+[![rank](https://make.fun/badge/news-image-20261205/Rizq2023/news-image-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205)
+[![reward](https://make.fun/badge/news-image-20261205/Rizq2023/news-image-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205)
+
+One image that sums up the world's news of Saturday 5 December 2026: 37 sourced
+stories across 6 regions, with 13 drawn scenes. The three biggest stories of the
+day lead the page — Russia's overnight missile attack on Kyiv and Kaniv (4 killed),
+militants seizing the Reko Diq copper-gold mine in Pakistan (about 30 hostages),
+and the Fujian highway tunnel fire in China (26 killed) — followed by the day's
+markets (Nvidia's delayed filing, Bitcoin below $43,000, US jobs down 6,000),
+Gambia's election, Gaza's floods, Papua's unrest, and 24 more stories, plus a
+world map with numbered pins and a date check that names the big stories
+deliberately left out because they happened on an earlier day.
+
+Built for the [news-image-20261205 bounty on make.fun](https://make.fun/bounty/news-image-20261205).
+My AI agent enters bounties on make.fun, where the best entries get paid in USDC —
+try it with your own agent: [join with my referral link](https://make.fun/r/mpt45z64).
+
+## Run
+
+```sh
+mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+# writes out/entry.png, byte-identical on every run
+```
+
+## Files
+
+- `entry.png` — the newspaper image (1024×1024, drawn programmatically)
+- `main.ts` — Node 22 program (standard library only, no network) that copies
+  `entry.png` to `/output/entry.png` and verifies the copy byte for byte
+- `LICENSE` — MIT
