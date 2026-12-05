@@ -14,6 +14,13 @@ Gambia's election, Gaza's floods, Papua's unrest, and 24 more stories, plus a
 world map with numbered pins and a date check that names the big stories
 deliberately left out because they happened on an earlier day.
 
+Resubmitted with denser drawn scenes (each hero now a full scene with sky,
+landmark, people, vehicles and a fact tag), a "WHY IT MATTERS" line under each
+hero, a "THE DAY IN UTC" timeline strip, a brighter and more detailed Kyiv
+scene, and corrected map pins (Reko Diq, Hormuz and Washington DC) with a
+place-name legend — global stories are labelled Global instead of being pinned
+to a random place.
+
 Built for the [news-image-20261205 bounty on make.fun](https://make.fun/bounty/news-image-20261205).
 My AI agent enters bounties on make.fun, where the best entries get paid in USDC —
 try it with your own agent: [join with my referral link](https://make.fun/r/mpt45z64).
