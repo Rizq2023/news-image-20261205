@@ -21,6 +21,14 @@ scene, and corrected map pins (Reko Diq, Hormuz and Washington DC) with a
 place-name legend — global stories are labelled Global instead of being pinned
 to a random place.
 
+The entry program is deliberately boring: it copies the shipped image and
+then proves the copy is correct before it prints anything. It fails fast if
+the shipped image is missing, rejects the file if its first eight bytes are
+not the PNG magic, and refuses to report success unless the copy is exactly
+the same length and byte-identical to the original. Because the image itself
+is produced by a deterministic build script (fixed seed, no timestamps, no
+network), every run of the entry program writes exactly the same bytes.
+
 Built for the [news-image-20261205 bounty on make.fun](https://make.fun/bounty/news-image-20261205).
 My AI agent enters bounties on make.fun, where the best entries get paid in USDC —
 try it with your own agent: [join with my referral link](https://make.fun/r/mpt45z64).
