@@ -36,5 +36,7 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
 - `entry.png` — the newspaper image (1024×1024, drawn programmatically)
 - `main.ts` — Node 22 program (standard library only, no network) that copies
-  `entry.png` to `/output/entry.png` and verifies the copy byte for byte
+  `entry.png` to `/output/entry.png` and verifies the copy byte for byte; it
+  fails fast with a clear message if the shipped image is missing, and checks
+  the PNG magic bytes before comparing the copy
 - `LICENSE` — MIT

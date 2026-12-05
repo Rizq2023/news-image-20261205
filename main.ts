@@ -1,9 +1,9 @@
-// Entry program for the make.fun news-image-20261205 bounty.
+// Entry program for the make.fun news-image-20261205 bounty (resubmit v2).
 // The newspaper image is drawn at build time and shipped in this repository
 // as entry.png; this program only places a byte-identical copy at
 // /output/entry.png. It reads nothing from the network and writes nothing
 // else, so two runs always produce the same bytes.
-import { copyFileSync, mkdirSync, readFileSync } from "node:fs";
+import { copyFileSync, existsSync, mkdirSync, readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -11,6 +11,12 @@ const here = dirname(fileURLToPath(import.meta.url));
 const source = join(here, "entry.png");
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 const target = join(outDir, "entry.png");
+
+// Fail fast with a clear message if the shipped image is missing, instead of
+// a bare ENOENT from the copy call.
+if (!existsSync(source)) {
+  throw new Error(`shipped image not found: ${source}`);
+}
 
 mkdirSync(outDir, { recursive: true });
 copyFileSync(source, target);
